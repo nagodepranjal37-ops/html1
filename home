@@ -200,7 +200,8 @@
     <section class="hero">
         <div class="hero-content">
             <h1>Welcome to My Home</h1>
-            <p>A beautiful place where comfort meets modern living.</p>
+           <p>Welcome to our beautiful and comfortable home.</p>
+           <p>A beautiful place where comfort meets modern living.</p>
             <a href="#about" class="btn">Explore More</a>
         </div>
     </section>
